@@ -1,7 +1,7 @@
 ---
 name: "drawio"
 displayName: "Draw.io Diagrams"
-description: "Create and edit draw.io diagram files (.drawio) for architecture diagrams, flowcharts, network diagrams ...
+description: "Create and edit draw.io diagram files (.drawio) for architecture diagrams, flowcharts, network diagrams ..."
 keywords: ["drawio", "diagram", "architecture", "flowchart", "network", "topology", "wireframe", "visual", "draw.io", "diagrams.net"]
 ---
 
